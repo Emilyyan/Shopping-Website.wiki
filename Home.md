@@ -11,4 +11,4 @@ Welcome to the Shopping-Website wiki for team 3!
 
 ## Deployment Details
 
-##Technologies
+## Technologies

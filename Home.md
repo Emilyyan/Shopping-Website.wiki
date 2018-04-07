@@ -10,3 +10,5 @@ Welcome to the Shopping-Website wiki for team 3!
 * [Iteration Planning](https://github.com/Emilyyan/Shopping-Website/wiki/Iteration-Planning)
 
 ## Deployment Details
+
+##Technologies

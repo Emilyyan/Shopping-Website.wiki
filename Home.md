@@ -10,4 +10,4 @@ Welcome to the Shopping-Website wiki for team 3!
 * [Deployment]()
 
 ## Technologies
-* [Technologies]()
+* [Technologies](https://github.com/Emilyyan/Shopping-Website/wiki/Technologies)

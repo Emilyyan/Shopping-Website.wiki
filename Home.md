@@ -8,5 +8,6 @@ Welcome to the Shopping-Website wiki for team 3!
 
 # Iteration Planning
 * [Burndown Chart]()
+* [Velocity]()
 
 # Deployment Details

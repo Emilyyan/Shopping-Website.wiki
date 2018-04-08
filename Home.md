@@ -14,4 +14,4 @@ In this project, we are going to implement a shopping website with functionaliti
 
 ## Technologies
 
-* [Technologies]()
+* [Technologies](https://github.com/Emilyyan/Shopping-Website/wiki/technologies)

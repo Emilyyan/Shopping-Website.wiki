@@ -12,10 +12,13 @@ The configuration and deployment include:
 Command lines:
 ```eb init```
 - initialize the current directory as an eb environment
+
 ```eb create```
 - launch a new instance on EC2
+
 ```eb deploy```
 - deploy the local project to remote instance
+
 ```eb open```
 open the web app in browser
 

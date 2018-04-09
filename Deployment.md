@@ -10,13 +10,13 @@ The configuration and deployment include:
 * Install Elastic Beanstalk CLI (Node version)
 
 Command lines:
-eb init
+```eb init```
 - initialize the current directory as an eb environment
-eb create
+```eb create```
 - launch a new instance on EC2
-eb deploy
+```eb deploy```
 - deploy the local project to remote instance
-eb open
+```eb open```
 open the web app in browser
 
 Elastic Beanstalk uses git for version management. Git commit before deployment. The project will be developed under the virtual env, and hence can only work under the virtual env locally.

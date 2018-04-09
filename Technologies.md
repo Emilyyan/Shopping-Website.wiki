@@ -4,7 +4,7 @@ Our team used **AngularJS** framework for building the interactive web applicati
 
 ### Backend
 
-We used **Node.js** for backend and selected **MongoDB** as our database. Our project is currently served on **Heroku** and will be later transferred to **AWS**.
+We used **Node.js** for backend and selected **MongoDB** as our database. Our project is currently served on  **AWS**.
 
 ### Others
 

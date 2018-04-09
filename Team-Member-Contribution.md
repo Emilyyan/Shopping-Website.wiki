@@ -8,4 +8,4 @@
 * Yihua did frontend deployment with Angular and material, Xueyan setup the routers for the website.
 
 *Yijun Zhang*: 
-* Deployed the project on AWS.
+* Deployed the project on AWS and set up Elastic Beanstalk environment.

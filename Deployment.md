@@ -33,6 +33,6 @@ Open the web app
 
 Connect to the remote instance 
 
-### Notice
+### Notices
 
-Elastic Beanstalk uses git for version management. Git commit before deployment. The project will be developed under the virtual env, and hence can only work under the virtual env locally.
+Elastic Beanstalk uses git for version management. Commit all changes before deployment. The project will be developed under the virtual env, and hence can only work under the virtual env locally.

@@ -13,18 +13,23 @@ The configuration and deployment include:
 Command lines:
 
 ```eb init```
+
 Initialize the current directory as an eb environment
 
 ```eb create```
+
 Launch a new instance on EC2
 
 ```eb deploy```
+
 Deploy the local project to remote instance
 
 ```eb open```
+
 Open the web app 
 
 ```eb ssh```
+
 Connect to the remote instance 
 
 Elastic Beanstalk uses git for version management. Git commit before deployment. The project will be developed under the virtual env, and hence can only work under the virtual env locally.

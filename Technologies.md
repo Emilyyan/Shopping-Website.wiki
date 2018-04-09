@@ -10,4 +10,4 @@ We used **Node.js** and **Express.js** for the back end and selected **MongoDB**
 
 * **Github** for version control and documents.
 * **Trello** for progress tracking.
-* **Elastic Beanstalk for project deployment**
+* **Elastic Beanstalk** for project deployment.

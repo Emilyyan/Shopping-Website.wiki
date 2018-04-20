@@ -32,7 +32,7 @@ Therefore we will need a total of (37 / 7.5) = 5 iterations to complete the proj
 #### Iteration Burndown  
 ![Iteration Burndown](https://preview.ibb.co/cEpK9x/Iteration_Burndown_team3.png)  
 ----
-#### Hourly Burndown  
-![Hourly Burndown](https://preview.ibb.co/jQ0nwc/Daily_Burndown_team3.png)
+#### Daily Burndown  
+![Daily Burndown](https://preview.ibb.co/jQ0nwc/Daily_Burndown_team3.png)
 
 

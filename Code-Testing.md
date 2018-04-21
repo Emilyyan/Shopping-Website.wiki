@@ -34,7 +34,6 @@ mocha ./test/testView.js --reporter mochawesome
 
 Test results on terminal output:
 ```
-
   test local server
     ✓ expected to return return 200 status code and information of all users in database (40ms)
     ✓ expected to return 404 status code if wrong api url

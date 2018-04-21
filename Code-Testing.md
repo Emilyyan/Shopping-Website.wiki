@@ -41,18 +41,24 @@ mocha ./test/testLocalServer.js --reporter mochawesome
 
 ---
 
-6/6 cases passed.
+10/10 cases passed.
 
 Test results on terminal output:
 ```
   test local server
-    ✓ expected to return return 200 status code and information of all users in database (40ms)
+    ✓ expected to return 200 status code and information of all users in database (42ms)
+    ✓ expected to return 200 status code and information of all users in database
     ✓ expected to return 404 status code if wrong api url
     ✓ expected to return 201 status code and the inserted user
     ✓ extected to return 404 if http method was wrong, no corresponding router
+    ✓ expected to return 200 status code and information of all products in database
+    ✓ expected to return 200 status code and information of 6 products in database
+    ✓ expected to return 200 status code and information of 0 orders in database
+    ✓ expected to return 201 status code
+    ✓ expected to return 400 status code
 
 
-  4 passing (80ms)
+  10 passing (146ms)
 ```
 
 Test results on mochawesome report:

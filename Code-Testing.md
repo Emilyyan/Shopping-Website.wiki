@@ -20,10 +20,10 @@ mocha ./test/testView.js --reporter mochawesome
 
 ### Back-end
 
-case1: to test if the backend and database was correctly set up
-case2: to test the response when wrong api was input
-case3:
-case4:
+Case1: If the backend and database was correctly set up, we can fetch data from the database
+Case2: If wrong api name is input, return 404
+Case3: If the sign-up feature was correctly implemented, we can insert a record into the database and return 201
+Case4: If correct api is input with incorrect HTTP method, return 404 
 
 4/4 cases passed.
 

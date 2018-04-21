@@ -67,7 +67,7 @@ Therefore we will need a total of (37 / 7.5) = 5 iterations to complete the proj
 
 ### ![updated](https://placehold.it/15/c5f015/000000?text=+) Iteration 2 [Updated]
 
-We've completed 3 iterations (iteration 0, 1 and 2) at this point, and the predicted number of iterations also needs an update due to the inclusion of new user stories and tasks (read/write product reviews). The total user story points has now been increased to 45, and therefore, the total number of iterations to complete the project has grown up as well.
+We've completed 3 iterations (iteration 0, 1 and 2) at this point, and the predicted number of iterations also needs an update due to the inclusion of new user stories and tasks (read/write product reviews). The total user story points has now been increased to 45, and therefore, the total number of iterations to complete the project has grown as well.
 
 So far we've completed 2 points for iteration 0, 5 points for iteration 1 and 7 points for iteration 2 (calculations are given above in the previous section). The remaining story points become 45-2-5-7 = 31 points. As a result, the number of remaining iterations would be calculated by the formula:
 

@@ -92,6 +92,8 @@ This brings our total number of predicted iterations up to 3(compleletd) + 5(rem
 #### Iteration Burn Down
 ![Updated Iteration Burn Down](https://preview.ibb.co/ebXzj7/iteration_burn_2.png)
 
+As shown in this updated iteration burn down chart, the data range of X axis is now from 0 to 7 (a total of 8 iterations) due to the new predicted number of iterations (explanations are given in previous section).
+
 #### Daily Burn Down
 ![Daily Burn Down](https://preview.ibb.co/kdnUHS/iteration_2_burndown.png)
 

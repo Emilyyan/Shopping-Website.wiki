@@ -11,11 +11,11 @@
 * Deployed the project on AWS and set up Elastic Beanstalk environment.
 
 ### Iteration 2
-*Yihua Shi
+*Yihua Shi*
 * Design and implement the page for shopping cart
 * Design and implement the page for order checkout
  
-### Xueyan Wu*:  
+*Xueyan Wu*:  
 * For user login and sign up dialogs, set up UI and client-side input validation. Implement the front end logic with data from server side API.
 * For product detail page, set up UI and implemented the logic with using server side API.
 * Add two user stories about product review and keep updating and completing the tasks on Trello.

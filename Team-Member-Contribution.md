@@ -11,7 +11,7 @@
 * Deployed the project on AWS and set up Elastic Beanstalk environment.
 
 ### Iteration 2
-*Yihua Shi*
+*Yihua Shi*:
 * Created shopping cart interface with data table and interactive filter
 * Rebuilt homepage to be responsive with flexbox layout, customized text display depending on product stock
 * Enabled homepage and shopping cart to load content dynamically with JSON data

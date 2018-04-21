@@ -7,8 +7,10 @@ In this project, we are going to implement a shopping website with functionaliti
 ## Iteration Planning
 * [Iteration Planning](https://github.com/Emilyyan/Shopping-Website/wiki/Iteration-Planning)
 
-## Design and Deployment Details
+## Design 
 * [Design Decisions and Details](https://github.com/Emilyyan/Shopping-Website/wiki/Design-Decisions-and-Details)
+
+## Deployment Details
 * [Deployment Details](https://github.com/Emilyyan/Shopping-Website/wiki/Deployment)
 
 ## Testing  

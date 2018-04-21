@@ -32,6 +32,21 @@ mocha ./test/testView.js --reporter mochawesome
 
 4/4 cases passed.
 
+Test results on terminal output:
+```
+
+  test local server
+    ✓ expected to return return 200 status code and information of all users in database (40ms)
+    ✓ expected to return 404 status code if wrong api url
+    ✓ expected to return 201 status code and the inserted user
+    ✓ extected to return 404 if http method was wrong, no corresponding router
+
+
+  4 passing (80ms)
+
+
+```
+
 ![hihi](https://github.com/Emilyyan/Shopping-Website/blob/master/test_back_end/test_backend.png)
 
 

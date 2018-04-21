@@ -6,8 +6,7 @@ We used chai as our testing frameworks for unit testing. We created 4 test cases
 
 ### install 
 ```
-npm install chai chai-http --save
-npm install mocha mochawesome --save
+npm install mocha mochawesome chai chai-http --save
 ```
 ### run the test
 ```

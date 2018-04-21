@@ -16,7 +16,7 @@
 * Rebuilt homepage to be responsive with flexbox layout, customized text display depending on product stock
 * Enabled homepage and shopping cart to load content dynamically with JSON data
 * Created shopping-cart functionalities (add/remove item to/from cart, calculate subtotals)
-* Updating WIKI pages about progress summary and iteration planning.
+* Updated wiki pages about progress summary and iteration planning.
  
 *Xueyan Wu*:  
 * For user login and sign up dialogs, set up UI and client-side input validation. Implement the front end logic with data from server side API.

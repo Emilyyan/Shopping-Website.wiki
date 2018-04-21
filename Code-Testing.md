@@ -34,6 +34,10 @@ mocha ./test/testLocalServer.js --reporter mochawesome
 
 * **Case 8**: Send a get request for all records in the *orders* collection to the server. Since there is no record in this collection, if the backend and database were correctly set up,  an empty JSON object will be returned with status code 200.
 
+* **Case 9**: Send a post request to the same API as the one tested in case 8. Since the API supports both HTTP get and post method, the server should return status code 201.
+
+* **Case 10**: Send a post request to update the database with incomplete information sent.  If the sign-up feature was correctly implemented, it will return status code 400 to indicate a bad request.
+
 
 ---
 

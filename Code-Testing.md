@@ -18,7 +18,7 @@ mocha ./test/testView.js --reporter mochawesome
 
 ## Test Results
 
-### Back-end
+### Back End
 
 Case1: If the backend and database was correctly set up, we can fetch data from the database
 Case2: If wrong api name is input, return 404
@@ -28,6 +28,9 @@ Case4: If correct api is input with incorrect HTTP method, return 404
 4/4 cases passed.
 
 ![hihi](https://github.com/Emilyyan/Shopping-Website/blob/master/test_back_end/test_backend.png)
+
+
+### Front End
 
 
 

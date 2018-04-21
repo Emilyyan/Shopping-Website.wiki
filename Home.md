@@ -12,7 +12,7 @@ In this project, we are going to implement a shopping website with functionaliti
 * [Deployment Details](https://github.com/Emilyyan/Shopping-Website/wiki/Deployment)
 
 ## Testing  
-* [Testing cases and result](https://github.com/Emilyyan/Shopping-Website/wiki/Code-Testing)
+* [Testing Cases and Result](https://github.com/Emilyyan/Shopping-Website/wiki/Code-Testing)
 
 ## Contributions
 * [Team-Member-Contribution](https://github.com/Emilyyan/Shopping-Website/wiki/Team-Member-Contribution)

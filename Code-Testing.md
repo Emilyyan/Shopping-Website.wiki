@@ -63,7 +63,7 @@ Test results on terminal output:
 
 Test results on mochawesome report:
 
-![hihi](https://github.com/Emilyyan/Shopping-Website/blob/master/test_back_end/test_backend.png)
+![hihi](https://github.com/Emilyyan/Shopping-Website/blob/master/test_back_end/test_it2)
 
 
 

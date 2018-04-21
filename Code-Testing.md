@@ -20,8 +20,8 @@ mocha ./test/testView.js --reporter mochawesome
 
 ### Back-end
 
-case1:
-case2:
+case1: to test if the backend and database was correctly set up
+case2: to test the response when wrong api was input
 case3:
 case4:
 

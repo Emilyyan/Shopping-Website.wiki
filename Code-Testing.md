@@ -15,3 +15,12 @@ node testdb.js
 mocha ./test/testLocalServer.js --reporter mochawesome
 mocha ./test/testView.js --reporter mochawesome
 ```
+
+## Test Results
+
+### Back-end
+4/4 cases passed.
+![hihi]()
+
+
+

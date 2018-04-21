@@ -1,7 +1,7 @@
 ## Progress Overview
 Our final goal of this project is to build a shopping website for virtual goods (e.g. games) that allows users to view products, sign in/out, add items to cart, edit cart, checkout and view order history, etc. We may not be able to fulfill all of the user stories by the end of this course, but so far we have created most of the necessary Angular components for various functionalities, finished design of data collections with mongodb and successfully established connection between frontend and backend data.
 
-## Current Iteration: 2
+## Iteration: 2
 By this point (the end of iteration 2), we have our [working prototype](http://shopping-website-dev.us-west-2.elasticbeanstalk.com/) deployed on AWS. We have created essential components such as home, sign-in, sign-up, shopping cart, checkout, product detail respectively as each of the site page and completed these interfaces. We also have navigation as a separate component along with all the other components since it will guide users throughout the whole site. We have set up the Angular router to achieve all the internal logic among pages. 
 
 Our [trello board](https://trello.com/b/cFHhJMyF/shopping-website) has extracted all the minor tasks that were previously under the checkbox and listed them as individual tasks to display our current progress in a more direct way since many of the tasks that were actually done were not noticed for our last iteration.

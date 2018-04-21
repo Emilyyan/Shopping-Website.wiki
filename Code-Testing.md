@@ -26,7 +26,8 @@ mocha ./test/testView.js --reporter mochawesome
 
 * **Case 3**: If the sign-up feature was correctly implemented, we can insert a record into the database and return 201
 
-* **Case 4**: If correct api is input with incorrect HTTP method, return 404 
+* **Case 4**: If correct api is input with incorrect HTTP method, return 404
+ 
 
 4/4 cases passed.
 

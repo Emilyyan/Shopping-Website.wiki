@@ -10,5 +10,6 @@ We used **Node.js** and **Express.js** for the back end and selected **MongoDB**
 
 * **[Github](https://github.com/Emilyyan/Shopping-Website)** for version control and documents.
 * **[Trello](https://trello.com/b/cFHhJMyF/shopping-website)** for progress tracking.
+* **[Chai.js]** for testing.
 * **Slack** for teammates communications.
 * **Elastic Beanstalk** for project deployment.

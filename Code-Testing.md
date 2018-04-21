@@ -1,6 +1,6 @@
 ## Overview
 
-We used chai as our testing frameworks for unit testing. We created 4 test cases for testing the logistics we have implemented so far. 
+We used Mocha and Chai as our testing frameworks for unit testing. We created 4 test cases for testing the logistics we have implemented so far. 
 
 ## Command lines
 
@@ -12,7 +12,6 @@ npm install mocha mochawesome chai chai-http --save
 ```
 node testdb.js
 mocha ./test/testLocalServer.js --reporter mochawesome
-mocha ./test/testView.js --reporter mochawesome
 ```
 
 ## Test Results

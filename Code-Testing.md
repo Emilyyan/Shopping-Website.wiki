@@ -1,6 +1,6 @@
 ## Overview
 
-We used chai as our testing frameworks for unit testing. We created 10 test cases, 6 for testing front-end interaction and 4 for testing back-end logistics we have implemented so far. 
+We used chai as our testing frameworks for unit testing. We created 4 test cases for front-end interaction and back-end logistics we have implemented so far. 
 
 ## Command lines
 

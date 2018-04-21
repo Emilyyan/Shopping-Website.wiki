@@ -10,4 +10,5 @@ We used **Node.js** and **Express.js** for the back end and selected **MongoDB**
 
 * **Github** for version control and documents.
 * **Trello** for progress tracking.
+* **Slack** for teammates communications.
 * **Elastic Beanstalk** for project deployment.

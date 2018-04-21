@@ -1,6 +1,6 @@
 ## Overview
 
-We used chai as our testing frameworks for unit testing. We created 4 test cases for front-end interaction and back-end logistics we have implemented so far. 
+We used chai as our testing frameworks for unit testing. We created 4 test cases for testing the logistics we have implemented so far. 
 
 ## Command lines
 
@@ -49,7 +49,6 @@ Test results on mochawesome report:
 ![hihi](https://github.com/Emilyyan/Shopping-Website/blob/master/test_back_end/test_backend.png)
 
 
-### Frontend
 
 
 

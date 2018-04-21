@@ -20,7 +20,8 @@ mocha ./test/testView.js --reporter mochawesome
 
 ### Back-end
 4/4 cases passed.
-![hihi]()
+
+![hihi](https://github.com/Emilyyan/Shopping-Website/blob/master/test_back_end/test_backend.png)
 
 
 

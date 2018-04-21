@@ -18,17 +18,22 @@ mocha ./test/testLocalServer.js --reporter mochawesome
 
 ### Backend
 
-* **Case 1**: Send a get request to the server. If the backend and database were correctly set up, it will request some data from the database as response.
+* **Case 1**: Send a get request for information of all users to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
 
-* **Case 2**: Set a wrong api name and send a get request, the server should return status code 404.
+* **Case 2**: Send a get request in a form submission for information of all users to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
 
-* **Case 3**: Send a post request to update the database. If the sign-up feature was correctly implemented, it will insert a record into the database and return status code 201.
+* **Case 3**: Use a wrong URL as the API to send a get request, the server should return status code 404.
 
-* **Case 4**: Send a get request to the same api as the one tested in test case 3. Since the api is for HTTP post method only, the server should return status code 404.
+* **Case 4**: Send a post request to update the database. If the sign-up feature was correctly implemented, it will insert a record into the database and return status code 201 and a JSON object as the response.
+
+* **Case 5**: Send a get request to the same API as the one tested in case 3. Since the API is for HTTP post method only, the server should return status code 404.
+
+* **Case 6**: Send a get request for information of all products to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
+
 
 ---
 
-4/4 cases passed.
+6/6 cases passed.
 
 Test results on terminal output:
 ```

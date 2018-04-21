@@ -19,6 +19,12 @@ mocha ./test/testView.js --reporter mochawesome
 ## Test Results
 
 ### Back-end
+
+case1:
+case2:
+case3:
+case4:
+
 4/4 cases passed.
 
 ![hihi](https://github.com/Emilyyan/Shopping-Website/blob/master/test_back_end/test_backend.png)

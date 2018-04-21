@@ -12,6 +12,9 @@
 
 ### Iteration 2
 *Yihua Shi & Xueyan Wu*:  
+* Design and implement the page for shopping cart
+* Design and implement the page for product details
+* Design and implement the pages for user login and sign up with client-side input validation
 
 *Yijun Zhang*: 
 * Create MongoDB database and collections needed locally and on AWS server

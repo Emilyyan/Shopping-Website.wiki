@@ -14,8 +14,7 @@
 *Yihua Shi & Xueyan Wu*:  
 
 *Yijun Zhang*: 
-* Create MongoDB database and collections needed
-* Set up database on AWS server
+* Create MongoDB database and collections needed locally and on AWS server
 * Create a server program connecting the frontend and database
 * Implement back-end logistics for the sign-up feature
 * Create test cases and unit testing program

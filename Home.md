@@ -3,9 +3,7 @@ Welcome to the Shopping-Website wiki for team 3!
 ## About
 * [Project Introduction](https://github.com/Emilyyan/Shopping-Website/wiki/project-introduction)
 
-Abstract:
-
-In this project, we are going to implement a shopping website with functionalities and deploy it on AWS cloud platform to provide public access. The tech stack used is MEAN (MongoDB, Express.js, AngularJS, Node.js) and we use Trello for project management.  
+Abstract: In this project, we are going to implement a shopping website with functionalities and deploy it on AWS cloud platform to provide public access. The tech stack used is MEAN (MongoDB, Express.js, AngularJS, Node.js) and we use Trello for project management.  
 
 ## Progress Summary
 * [Progress Summary](https://github.com/Emilyyan/Shopping-Website/wiki/Progress-Summary)

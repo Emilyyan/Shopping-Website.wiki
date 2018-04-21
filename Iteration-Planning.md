@@ -38,7 +38,6 @@ All these tasks added up to a total working hour of 8.5 hrs, and would be conver
 
 The velocity for the following iteration will be adopted by the actual number of points completed by previous iteration. So it's 5 for iteration 2.
 
-
 ### ![updated](https://placehold.it/15/c5f015/000000?text=+) Iteration 2 [Updated]:
 For iteration 2, we have added user stories to allow users to add/view product reviews, which raised our total story points from 37 to 45. 
 
@@ -55,6 +54,8 @@ The tasks that we've completed for this iteration include:
 Please refer to our [trello board](https://trello.com/b/cFHhJMyF/shopping-website) to find a detailed description for each of these tasks.
 
 All these tasks added up to a total working hour of 14 hrs, and would be converted into 14/2 = 7 points based on our assumption that 1 story points is equivalent to 2 working hours.
+
+The velocity for the following iteration will be adopted by the actual number of points completed by previous iteration. So it's 7 for iteration 3.
 
 # Predicted Number of Iterations
 

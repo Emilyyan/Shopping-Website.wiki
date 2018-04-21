@@ -18,17 +18,21 @@ mocha ./test/testLocalServer.js --reporter mochawesome
 
 ### Backend
 
-* **Case 1**: Send a get request for information of all users to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
+* **Case 1**: Send a get request for all records in the *users* collection to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
 
-* **Case 2**: Send a get request in a form submission for information of all users to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
+* **Case 2**: Send a get request in a form submission for all records in the *users* collection to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
 
 * **Case 3**: Use a wrong URL as the API to send a get request, the server should return status code 404.
 
-* **Case 4**: Send a post request to update the database. If the sign-up feature was correctly implemented, it will insert a record into the database and return status code 201 and a JSON object as the response.
+* **Case 4**: Send a post request to update the database. If the sign-up feature was correctly implemented, it will insert a record into the *users* collection in the database and return status code 201 and a JSON object as the response.
 
 * **Case 5**: Send a get request to the same API as the one tested in case 3. Since the API is for HTTP post method only, the server should return status code 404.
 
-* **Case 6**: Send a get request for information of all products to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
+* **Case 6**: Send a get request for all records in the *products* collection to the server. If the backend and database were correctly set up,  a JSON object will be returned with status code 200.
+
+* **Case 7**: Send a get request for all records in the *products* collection to the server. Since there are 6 records in the collection, if the backend and database were correctly set up,  a JSON object with the length of 6 will be returned with status code 200.
+
+* **Case 8**: Send a get request for all records in the *orders* collection to the server. Since there is no record in this collection, if the backend and database were correctly set up,  an empty JSON object will be returned with status code 200.
 
 
 ---

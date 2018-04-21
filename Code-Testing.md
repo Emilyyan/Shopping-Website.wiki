@@ -18,13 +18,13 @@ mocha ./test/testLocalServer.js --reporter mochawesome
 
 ### Backend
 
-* **Case 1**: If the backend and database was correctly set up, we can fetch data from the database
+* **Case 1**: Send a get request to the server. If the backend and database were correctly set up, it will request some data from the database as response.
 
-* **Case 2**: If wrong api name is input, return 404
+* **Case 2**: Set a wrong api name and send a get request, the server should return status code 404.
 
-* **Case 3**: If the sign-up feature was correctly implemented, we can insert a record into the database and return 201
+* **Case 3**: Send a post request to update the database. If the sign-up feature was correctly implemented, it will insert a record into the database and return status code 201.
 
-* **Case 4**: If correct api is input with incorrect HTTP method, return 404
+* **Case 4**: Send a get request to the same api as the one tested in test case 3. Since the api is for HTTP post method only, the server should return status code 404.
 
 ---
 

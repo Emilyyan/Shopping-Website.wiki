@@ -7,11 +7,10 @@ We decide to use Angular5 framework and Material Design(similar with Bootstrap b
 * We use HttpClient module on client side to implement GET and POST requests. It turned out our front end code logic have worked well with server side API/local JSON files so far. 
 
 ### Middleware  
-We use Express.
+We use Express for the convinence of implementing rest api and setting router, and serving static files such as images.
 
 ### Back End
-* We decide to use MongoDB as the database to store all the information including User information, Authentication, products, shopping cart...  
-* Node.js 
-
+* We decided to use MongoDB as the database to store all the information including Users, Authentication, products, shopping carts, Orders 
+* We decided to use Node.js and Express framework for back-end development, and import Chai as node module for unit testing.
 
 

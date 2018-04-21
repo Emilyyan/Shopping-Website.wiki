@@ -2,14 +2,14 @@
 
 We used chai as our testing frameworks for unit testing. We created 10 test cases, 6 for testing front-end interaction and 4 for testing back-end logistics we have implemented so far. 
 
-## Usage
+## Command lines
 
 ### install 
 ```
 npm install chai chai-http --save
 npm install mochawesome
 ```
-## run the test
+### run the test
 ```
 node testdb.js
 mocha ./test/testLocalServer.js --reporter mochawesome

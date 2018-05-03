@@ -11,6 +11,9 @@ Abstract: In this project, we are going to implement a shopping website with fun
 ## Iteration Planning
 * [Iteration Planning](https://github.com/Emilyyan/Shopping-Website/wiki/Iteration-Planning)
 
+## Final Project Status
+* [Iteration Planning](https://github.com/Emilyyan/Shopping-Website/wiki/Final-Project-Status)
+
 ## Design 
 * [Design Decisions and Details](https://github.com/Emilyyan/Shopping-Website/wiki/Design-Decisions-and-Details)
 

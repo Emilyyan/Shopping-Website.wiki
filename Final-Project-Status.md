@@ -1,0 +1,1 @@
+As we expected, we finished most tasks except the payment and the review story we added last iteration.

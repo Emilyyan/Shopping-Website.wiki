@@ -142,7 +142,7 @@ As shown in our daily burn down chart for iteration 2, the starting point is 38 
 ### ![updated](https://placehold.it/15/c5f015/000000?text=+) Iteration 3 [Updated]:
 
 #### Iteration Burn Down
-![Updated Iteration Burn Down](https://preview.ibb.co/eu46m7/Iteration_burn_down.png)
+![Updated Iteration Burn Down](https://preview.ibb.co/mfXbm7/Iteration_burn_down.png)
 
 As shown in this updated iteration burn down chart, the data range of X axis is now from 0 to 5 (a total of 6 iterations) due to the new predicted number of iterations (explanations are given in previous section).
 

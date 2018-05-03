@@ -147,6 +147,6 @@ As shown in our daily burn down chart for iteration 2, the starting point is 38 
 As shown in this updated iteration burn down chart, the data range of X axis is now from 0 to 5 (a total of 6 iterations) due to the new predicted number of iterations (explanations are given in previous section).
 
 #### Daily Burn Down
-![Iteration 3 Daily Burn Down](https://preview.ibb.co/eRTXR7/iteration_3_daily.png)
+![Iteration 3 Daily Burn Down](https://preview.ibb.co/dUuveS/iteration_3_daily.png)
 
 As shown in our daily burn down chart for iteration 3, the starting point is 32 story points as we start from 46-2-5-7=32 points remaining.

@@ -37,6 +37,7 @@
 *Xueyan Wu*:
 * Update Trello user stories and tasks
 * Kept updating wiki page about final project status
+* Responsible for the presentation slides
 * Implemented user dashboard User Interface
 * Implemented all tabs of dashboard and client side logic
 

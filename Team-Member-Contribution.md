@@ -31,3 +31,17 @@
 * Create test cases and unit testing program
 * Keep updating the deployment of our application
 
+### Iteration 3
+*Yijun Zhang*:
+
+*Xueyan Wu*:
+
+*Yihua Shi*:
+* Implemented add to cart functionality on homepage
+* Updated shopping cart logic (send POST request w/ updated cart items to server upon cart update)
+* Implemented checkout logic (GET user saved address from server, enabled form autofill for shipping address)
+* Created interfaces.ts to better manage different type of collections
+* Rewrote GET requests using promise to ensure sequential data retrieval
+* Added stock validation for 'add to cart' & 'update cart'
+* Kept updating wiki page about iteration planning, burn-down charts
+ 

@@ -32,7 +32,6 @@
 * Keep updating the deployment of our application
 
 ### Iteration 3
-*Yijun Zhang*:
 
 *Xueyan Wu*:
 * Update Trello user stories and tasks
@@ -49,4 +48,11 @@
 * Rewrote GET requests using promise to ensure sequential data retrieval
 * Added stock validation for 'add to cart' & 'update cart'
 * Kept updating wiki page about iteration planning, burn-down charts
+
+*Yijun Zhang*:
+
+* Implemented database CRUD operations to fulfill front-end requests such as user signup/login and information update 
+* Implemented back-end logistics of page/route redirection and parsing/composing the /response contents 
+* Implemented the session-based authentication to create/maintain/expire user login status
+* Deploy and test the web app on AWS EC2
  

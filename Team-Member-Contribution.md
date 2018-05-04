@@ -51,8 +51,8 @@
 
 *Yijun Zhang*:
 
-* Implemented database CRUD operations to fulfill front-end requests such as user signup/login and information update 
+* Implemented database CRUD operations to fulfill front-end requests such as user signup/login, information update and shopping cart edit 
 * Implemented back-end logistics such as page/route redirection and parsing/composing the request/response contents 
 * Implemented the session-based authentication to create/maintain/expire user login status
-* Deploy and test the web app on AWS EC2
+* Deployed and tested the web app on AWS EC2
  

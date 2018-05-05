@@ -53,6 +53,6 @@
 
 * Implemented database CRUD operations to fulfill front-end requests such as user signup/login, information update and shopping cart edit 
 * Implemented back-end logistics such as page/route redirection and parsing/composing the request/response contents 
-* Implemented the session-based authentication to create/maintain/expire user login status
+* Implementing the session-based authentication to create/maintain/expire user login status
 * Deployed and tested the web app on AWS EC2
  
